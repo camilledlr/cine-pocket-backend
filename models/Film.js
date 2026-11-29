@@ -79,7 +79,9 @@ filmSchema.pre('save', async function () {
   if (!isCreation && !titleChanged) return;
 
   try {
-    const posterPath = await fetchPosterPath(this.title);
+    // On passe le document entier : année, réalisateur, acteurs et origine aident à
+    // choisir le bon film parmi les homonymes
+    const posterPath = await fetchPosterPath(this);
     // Renommage sans résultat : on garde l'ancienne affiche (souvent une simple correction)
     if (posterPath) this.posterPath = posterPath;
   } catch (error) {

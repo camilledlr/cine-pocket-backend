@@ -36,7 +36,7 @@ async function backfillPosters() {
 
     for (const film of films) {
       try {
-        const posterPath = await fetchPosterPath(film.title);
+        const posterPath = await fetchPosterPath(film);
 
         if (!posterPath) {
           console.log(`❓ Pas de résultat TMDB : ${film.title}`);
