@@ -9,6 +9,7 @@ var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 const filmsRouter = require('./routes/api/films');
 const listsRouter = require('./routes/api/lists');
+const recapsRouter = require('./routes/api/recaps');
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 
@@ -34,6 +35,7 @@ app.use('/', indexRouter);
 app.use('/users', usersRouter);
 app.use('/api/films', filmsRouter);
 app.use('/api/lists', listsRouter);
+app.use('/api/recaps', recapsRouter);
 
 
 module.exports = app;

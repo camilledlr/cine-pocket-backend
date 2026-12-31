@@ -7,7 +7,9 @@
     "dev": "nodemon ./bin/www",
     "import:filmstowatch": "node scripts/importFilmsWatchlist.js",
     "backfill:posters": "node scripts/backfillPosters.js",
-    "seed:dev": "node scripts/seedDevData.js"
+    "seed:dev": "node scripts/seedDevData.js",
+    "export:year": "node scripts/exportYear.js",
+    "save:recap": "node scripts/saveRecap.js"
   },
   "dependencies": {
     "cookie-parser": "~1.4.4",
